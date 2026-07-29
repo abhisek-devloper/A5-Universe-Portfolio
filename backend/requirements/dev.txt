@@ -1,0 +1,13 @@
+# requirements/dev.txt
+-r base.txt
+
+# Dev tools
+django-debug-toolbar>=4.3
+ipython>=8.22
+factory-boy>=3.3
+faker>=24.1
+
+# Testing
+pytest>=8.1
+pytest-django>=4.8
+pytest-cov>=5.0
