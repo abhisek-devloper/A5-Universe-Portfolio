@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { Mail, Globe } from "lucide-react";
 import { FaGithub, FaTwitter, FaLinkedin, FaYoutube } from "react-icons/fa6";
-import Image from "next/image";
 
 const mainLinks = [
   { name: "Projects", href: "/projects" },
@@ -30,19 +29,9 @@ export default function Footer() {
           {/* Brand & Mission Section */}
           <div className="md:col-span-2 space-y-4">
             <Link href="/" className="inline-block group">
-              <div className="flex items-center gap-3">
-                <div className="relative w-10 h-10 rounded-xl overflow-hidden border border-white/20 dark:border-white/10 bg-white dark:bg-zinc-900 shadow-sm group-hover:shadow-md transition-all">
-                  <Image 
-                    src="/images/a5_white.png" 
-                    alt="A5 Universe Logo" 
-                    fill 
-                    className="object-contain p-1.5 dark:invert-0 invert transition-transform group-hover:scale-110" 
-                  />
-                </div>
-                <span className="text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-zinc-900 to-zinc-600 dark:from-white dark:to-zinc-400">
-                  A5 Universe
-                </span>
-              </div>
+              <span className="text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-zinc-900 to-zinc-600 dark:from-white dark:to-zinc-400">
+                A5 Universe
+              </span>
             </Link>
             <p className="text-muted-foreground text-sm max-w-sm leading-relaxed">
               A complete Developer Ecosystem Platform showcasing skills, projects, research, blogs, and community engagement. Modernizing the digital frontier.
